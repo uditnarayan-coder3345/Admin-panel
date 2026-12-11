@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.7" stop-color="#1c2340"/><stop offset="1" stop-color="#0a0a12"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39415f"/><stop offset="1" stop-color="#0c0d15"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#222a44"/><stop offset="1" stop-color="#080810"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F5C351" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F5C351" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="640" cy="110" r="130" fill="url(#moonGlow)"/>
+  <circle cx="640" cy="110" r="42" fill="#F5C351" opacity="0.92"/>
+  <path d="M0 330 L150 190 L250 270 L340 175 L470 300 L560 230 L700 330 L800 280 V450 H0 Z" fill="url(#m1)"/>
+  <path d="M0 450 V370 L120 330 L260 380 L410 320 L540 380 L660 340 L800 390 V450 Z" fill="url(#m2)"/>
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="120" cy="80" r="1.6"/><circle cx="210" cy="140" r="1.2"/><circle cx="320" cy="70" r="1.8"/>
+    <circle cx="440" cy="120" r="1.3"/><circle cx="520" cy="60" r="1.5"/><circle cx="730" cy="180" r="1.2"/>
+    <circle cx="80" cy="190" r="1.1"/><circle cx="380" cy="180" r="1.4"/>
+  </g>
+</svg>

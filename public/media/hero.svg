@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141021"/><stop offset="1" stop-color="#07060a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="45%">
+      <stop offset="0" stop-color="#F5C351" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F5C351" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="400" cy="205" r="210" fill="url(#halo)"/>
+  <g stroke="#F5C351" fill="none" opacity="0.9">
+    <circle cx="400" cy="205" r="96" stroke-width="2"/>
+    <circle cx="400" cy="205" r="76" stroke-width="1" opacity="0.5"/>
+    <g stroke-width="2">
+      <path d="M400 109v18M400 283v18M304 205h18M478 205h18M332 137l13 13M455 260l13 13M468 137l-13 13M345 260l-13 13"/>
+    </g>
+    <g stroke-width="1.2" opacity="0.45">
+      <circle cx="400" cy="205" r="58"/><circle cx="400" cy="205" r="40"/>
+    </g>
+  </g>
+  <circle cx="400" cy="205" r="13" fill="#F5C351"/>
+  <text x="400" y="390" text-anchor="middle" font-family="Georgia, serif" font-size="17" letter-spacing="10" fill="#F5C351" opacity="0.7">SUDERSHAN</text>
+</svg>
